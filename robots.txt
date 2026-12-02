@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://xenoblade67.github.io/Complexe-Scolaire-Notre-Dame-Du-Carmel/sitemap.xml
+Sitemap: https://xenoblade67.github.io/Complexe-Scolaire-Notre-Dame-Du-Carmel/sitemap.txt
